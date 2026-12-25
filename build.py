@@ -458,7 +458,7 @@ def ozgun_baslik(p) -> str:
 def yayin_satiri(p) -> str:
     rozet = "".join(f'<span class="rozet">{e(i)}</span>' for i in p.get("indeks", []))
     if p.get("genis"):
-        rozet += f'<span class="rozet vurgu">{UI["genis"]}</span>'
+        rozet += f'<span class="rozet vurgu">{UI["genis"] if p["genis"]["govde_md"].strip() else UI["ozet"]}</span>'
     bag = [f'<a href="yayinlar/{p["slug"]}/">{UI["ayrinti"]}</a>']
     if p.get("doi"):
         bag.append(f'<a href="https://doi.org/{e(p["doi"])}">DOI</a>')
@@ -711,7 +711,9 @@ def main():
     yaz("llms-full.txt", "\n".join([llms_txt(), "\n---\n"] + [yayin_md(p) + "\n---\n" for p in PUBS]))
     yaz("yayinlar.bib", "\n\n".join(bibtex(p) for p in PUBS) + "\n")
     yaz("yayinlar.json", json.dumps([csl(p) for p in PUBS], ensure_ascii=False, indent=1))
-    yaz("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
+    kok = BASE.removesuffix("/en")
+    # Tarayıcılar yalnızca kök adresteki robots.txt dosyasını okur, bu nedenle iki harita da yazılır.
+    yaz("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {kok}/sitemap.xml\nSitemap: {kok}/en/sitemap.xml\n")
     sm = "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{BUGUN}</lastmod></url>"
                  for u in ["/"] + [f"/yayinlar/{p['slug']}/" for p in PUBS])
     yaz("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n'
