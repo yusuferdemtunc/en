@@ -1,0 +1,56 @@
+# Site ve kişi bilgileri. Değişiklik yalnızca bu dosyadan yapılır.
+# İNGİLİZCE SİTE (depo: en  ->  yusuferdemtunc.github.io/en)
+dil: en
+base_url: "https://yusuferdemtunc.github.io/en"
+karsi_site_url: "https://yusuferdemtunc.github.io"
+
+kisi:
+  ad: "Yusuf Erdem Tunç"
+  unvan: "Dr. Öğr. Üyesi"
+  unvan_en: "Assistant Professor"
+  kurum: "Karadeniz Teknik Üniversitesi"
+  kurum_en: "Karadeniz Technical University"
+  birim: "İktisadi ve İdari Bilimler Fakültesi, Çalışma Ekonomisi ve Endüstri İlişkileri Bölümü"
+  birim_en: "Faculty of Economics and Administrative Sciences, Department of Labour Economics and Industrial Relations"
+  anabilim_dali: "İş Hukuku ve Sosyal Güvenlik Hukuku"
+  anabilim_dali_en: "Chair of Labour and Social Security Law"
+  sehir: "Trabzon"
+  eposta: "yusuferdemtunc@ktu.edu.tr"
+  foto: ""   # örn. assets/foto.jpg
+  tanitim: >-
+    İş hukuku, sosyal güvenlik hukuku, iş sağlığı ve güvenliği hukuku ve sosyal politika
+    alanlarında çalışmaktadır. Güvencesiz istihdam, yaşlı çalışanlar, aile dostu çalışma
+    düzenlemeleri, platform ekonomisinin düzenlenmesi ve toplu iş hukuku başlıca araştırma
+    konuları arasında bulunmaktadır. Çalışmalarında hukuki normları sosyal politika
+    perspektifiyle ele alarak uygulanabilir politika önerileri geliştirmektedir.
+  tanitim_en: >-
+    Works on labour law, social security law, occupational safety and health law and social
+    policy, with a focus on precarious employment, older workers, family-friendly working
+    arrangements, platform work regulation and collective labour law.
+  arastirma_alanlari:
+    - "İş hukuku"
+    - "Sosyal güvenlik hukuku"
+    - "İş sağlığı ve güvenliği hukuku"
+    - "Sosyal politika"
+    - "Güvencesiz istihdam"
+    - "Yaşlı çalışanlar"
+    - "Platform ekonomisi"
+    - "Aile dostu çalışma düzenlemeleri"
+  arastirma_alanlari_en:
+    - "Labour law"
+    - "Social security law"
+    - "Occupational safety and health law"
+    - "Social policy"
+    - "Precarious employment"
+    - "Older workers"
+    - "Platform economy"
+    - "Work-life balance"
+
+kimlikler:
+  orcid: "0000-0002-0854-4155"
+  google_scholar: "https://scholar.google.com/citations?user=B2cYlugAAAAJ"
+  scopus: "58655645300"
+  wos_researcherid: "V-6388-2017"
+  avesis: "https://avesis.ktu.edu.tr/yusuferdemtunc"
+  yoksis: "https://akademik.yok.gov.tr/academician-details?authorGuidId=14B68F469BA90095"
+  researchgate: "https://www.researchgate.net/profile/Yusuf-Tunc"

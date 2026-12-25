@@ -1,0 +1,460 @@
+# Yayın listesi. Kaynak: AVESİS (18.12.2026 itibarıyla görünen 33 kayıt).
+# Alanlar:
+#   tur: makale | bildiri | kitap | bolum
+#   baslik_en / baslik_tr: başlığın diğer dildeki karşılığı (her yayında zorunlu)
+#   anahtar / anahtar_en: Türkçe ve İngilizce anahtar kelimeler
+#   one_cikan: true  -> ana sayfada "Seçilmiş Çalışmalar" bölümünde gösterilir
+#   ozet: yayımlanmış özet (yazarın kendi özeti). Varsa Google Scholar etiketleri üretilir.
+#   genisletilmis_ozet: content/ozetler/<slug>.md dosyası varsa otomatik eklenir.
+#   pdf: assets/pdf/<dosya>.pdf  (yalnızca yayınevi politikası izin veriyorsa, çoğunlukla kabul edilmiş makale sürümü)
+#   yayinda: false -> listede gösterilmez
+# Yazar sırası AVESİS'teki sıraya göredir.
+
+- tur: makale
+  baslik: "Mobbing ile Mücadelede İş Sağlığı ve Güvenliği Hukuku"
+  baslik_en: "Occupational Health and Safety Law in Preventing Mobbing"
+  yazarlar: ["Tunç, Y. E.", "Aslantürk, O."]
+  yil: 2024
+  dergi: "Yasama Dergisi"
+  sayi: "50"
+  sayfa: "39-74"
+  indeks: ["TR Dizin"]
+  dil: tr
+  one_cikan: true
+  anahtar: ["mobbing", "psikolojik taciz", "işyerinde zorbalık", "psikososyal riskler", "İş Sağlığı ve Güvenliği Kanunu"]
+  anahtar_en: ["mobbing", "psychological violence", "workplace bullying", "psychosocial risks", "Occupational Health and Safety Law"]
+
+- tur: makale
+  baslik: "Neo-Luddism in the Shadow of Luddism"
+  baslik_tr: "Luddizmin Gölgesinde Neo-Luddizm"
+  yazarlar: ["Tunç, Y. E.", "Öcal, A. T."]
+  yil: 2023
+  dergi: "Perspectives on Global Development and Technology"
+  cilt: "22"
+  sayi: "1-2"
+  sayfa: "5-26"
+  doi: "10.1163/15691497-12341649"
+  yayinci: "Brill"
+  indeks: ["ESCI", "Scopus"]
+  dil: en
+  one_cikan: true
+  anahtar: ["sanayileşme", "işgücü piyasası", "Luddizm", "Neo-Luddizm", "teknoloji"]
+  anahtar_en: ["industrialization", "labor market", "luddism", "neo-luddism", "technology"]
+
+- tur: makale
+  baslik: "Sendikaların İş-Yaşam Dengesine Yönelik Yaklaşımları"
+  baslik_en: "The Approaches of Trade Unions Concerning Work-Life Balance"
+  anahtar: [iş-yaşam dengesi, sendikalar, esnek çalışma, cinsiyet eşitliği, ebeveynlik izni]
+  anahtar_en: [work-life balance, trade unions, flexible work, gender equality, parental leave]
+  yazarlar: ["Öcal, A. T.", "Tunç, Y. E."]
+  yil: 2019
+  dergi: "Karatahta İş Yazıları"
+  sayi: "13"
+  sayfa: "59-76"
+  dil: tr
+
+- tur: makale
+  baslik: "Türkiye'de Yabancıların Çalışma İzinleri: Suriyeliler Örneği"
+  baslik_en: "Work Permit of Foreigners in Turkey and the Case of Syrians"
+  anahtar: [işgücü piyasası, çalışma izni, yabancılar, Suriyeliler]
+  anahtar_en: [labor market, work permit, foreigners, Syrians]
+  yazarlar: ["Aslantürk, O.", "Tunç, Y. E."]
+  yil: 2018
+  dergi: "Ombudsman Akademik"
+  cilt: "5"
+  sayi: "9"
+  sayfa: "143-180"
+  indeks: ["TR Dizin"]
+  dil: tr
+
+- tur: makale
+  baslik: "Yabancıların Türkiye'de Kayıtdışı İstihdamı"
+  baslik_en: "Informal Employment of Foreigners in Turkey"
+  anahtar: [yabancılar, kayıtdışı istihdam, kaçak işçilik, dış göç]
+  anahtar_en: [foreigners, informal employment, undeclared work, international migration]
+  yazarlar: ["Aslantürk, O.", "Tunç, Y. E."]
+  yil: 2018
+  dergi: "Aksaray Üniversitesi İktisadi ve İdari Bilimler Fakültesi Dergisi"
+  cilt: "10"
+  sayi: "4"
+  sayfa: "13-20"
+  dil: tr
+
+- tur: makale
+  baslik: "Türkiye'de Çalışma Yaşamında Özel Grupların İş Sağlığı ve Güvenliği Kapsamında Değerlendirilmesi"
+  baslik_en: "Evaluation within the Scope Occupational Health and Safety of Disadvantaged Groups in the Working Life in Turkey"
+  anahtar: [özel gruplar, iş sağlığı ve güvenliği, çalışma yaşamı, iş kazası ve meslek hastalıkları]
+  anahtar_en: [disadvantaged groups, occupational health and safety, working life, occupational accidents and diseases]
+  yazarlar: ["Şen, M.", "Tunç, Y. E."]
+  yil: 2018
+  dergi: "Emek ve Toplum"
+  cilt: "6"
+  sayi: "16"
+  sayfa: "568-596"
+  dil: tr
+
+- tur: makale
+  baslik: "Gemi Adamlarının Hizmet Sözleşmelerinin Sona Ermesi"
+  baslik_en: "Termination of Seafarers' Service Contracts"
+  anahtar: [Deniz İş Hukuku, hizmet sözleşmesi, fesih]
+  anahtar_en: [maritime labor law, service contract, termination]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2017
+  dergi: "The Journal of Social Sciences"
+  cilt: "17"
+  sayi: "17"
+  sayfa: "514-530"
+  doi: "10.16990/sobider.3907"
+  dil: tr
+
+- tur: makale
+  baslik: "Türk Borçlar Kanununda Ölüm Tazminatı"
+  baslik_en: "Death Compensation in the Law of Obligations"
+  anahtar: [ölüm, tazminat, ölüm tazminatı, miras, Türk Borçlar Kanunu]
+  anahtar_en: [death, compensation, death compensation, estate, the law of obligations]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2017
+  dergi: "PressAcademia Procedia"
+  cilt: "3"
+  sayi: "1"
+  sayfa: "402-408"
+  doi: "10.17261/pressacademia.2017.426"
+  dil: tr
+
+- tur: makale
+  baslik: "Türk İş Hukukunda Mobbing"
+  baslik_en: "Mobbing in Turkish Labor Law"
+  anahtar: [mobbing, psikolojik şiddet, işyerinde zorbalık, iş hukuku, mobbing ile başa çıkma]
+  anahtar_en: [mobbing, psychological violence, bullying at work, labor law, coping with mobbing]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2017
+  dergi: "PressAcademia Procedia"
+  cilt: "3"
+  sayi: "1"
+  sayfa: "409-422"
+  doi: "10.17261/pressacademia.2017.427"
+  dil: tr
+
+# ---------------- Kitap ve kitap bölümleri ----------------
+- tur: bolum
+  baslik: "Ayrımcılık ve Sosyal Politika"
+  baslik_en: "Discrimination and Social Policy"
+  anahtar: [ayrımcılık, çalışma hayatı, fırsat eşitliği, sosyal politika]
+  anahtar_en: [discrimination, working life, equality of opportunity, social policy]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2026
+  kitap: "Günümüzdeki Düzenlemeler ve Sosyal Politika"
+  editorler: ["Daldal, Ş.", "Güllü, G."]
+  yayinci: "Akademisyen Kitabevi"
+  yer: "Ankara"
+  sayfa: "121-150"
+  dil: tr
+
+- tur: bolum
+  baslik: "Gençlere Yönelik Sosyal Politikalar"
+  baslik_en: "Social Policies for Young People"
+  anahtar: [gençlik, genç işsizliği, beceri uyumsuzluğu, prekarya, sosyal politika]
+  anahtar_en: [youth, youth unemployment, skills mismatch, precariat, social policy]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2026
+  kitap: "Günümüzdeki Düzenlemeler ve Sosyal Politika"
+  editorler: ["Daldal, Ş.", "Güllü, G."]
+  yayinci: "Akademisyen Kitabevi"
+  yer: "Ankara"
+  sayfa: "177-194"
+  dil: tr
+
+- tur: bolum
+  baslik: "Yaşlı Çalışanlar ve İş-Yaşam Dengesi: Uluslararası Uygulamalar"
+  baslik_en: "Older Workers and Work-Life Balance: International Practices"
+  anahtar: [yaşlı çalışanlar, iş-yaşam dengesi, sosyal politika]
+  anahtar_en: [older workers, work-life balance, social policy]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2025
+  kitap: "Sosyal Politikada Güncel Konular"
+  editorler: ["Yılmaz, G. K.", "Burçin, E."]
+  yayinci: "Ekin Yayınevi"
+  yer: "Bursa"
+  sayfa: "61-78"
+  dil: tr
+
+- tur: bolum
+  baslik: "Farklı Refah Rejimlerinde Tamamlayıcı Emeklilik Uygulamaları"
+  baslik_en: "Supplementary Pension Practices in Different Welfare Regimes"
+  anahtar: [tamamlayıcı emeklilik, refah rejimleri, emeklilik sistemleri, risk paylaşımı, sosyal güvenlik]
+  anahtar_en: [supplementary pensions, welfare regimes, pension systems, risk sharing, social security]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2025
+  kitap: "Toplumsal Değişim ve Sosyal Politika"
+  editorler: ["Ersöz, B."]
+  yayinci: "Eğitim Yayınevi"
+  yer: "Ankara"
+  sayfa: "137-159"
+  dil: tr
+
+- tur: bolum
+  baslik: "Cyber Spirituality in the Workplace"
+  baslik_tr: "İşyerinde Siber Maneviyat"
+  anahtar: [siber maneviyat, dijital güvenlik, siber zorbalık, dijital etik, örgütlerde siber maneviyat, dijital mahremiyet, işyeri maneviyatı]
+  anahtar_en: [cyber-spirituality, digital security, cyberbullying, digital ethics, cyber-spirituality in organizations, digital privacy, workplace spirituality]
+  yazarlar: ["Atalay, M. Ö.", "Tunç, Y. E.", "Erkengel, H. C."]
+  yil: 2023
+  kitap: "Spirituality Management in the Workplace"
+  editorler: ["Özsungur, F.", "Bekar, F."]
+  yayinci: "Emerald Publishing"
+  yer: "Leeds"
+  sayfa: "359-382"
+  doi: "10.1108/978-1-83753-450-020231016"
+  dil: en
+
+- tur: kitap
+  baslik: "Aile Dostu İş Hukuku Uygulamaları"
+  baslik_en: "Family-Friendly Labour Law Practices"
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2022
+  yayinci: "Yetkin Yayınları"
+  yer: "Ankara"
+  dil: tr
+  one_cikan: true
+  anahtar: ["aile dostu iş hukuku", "iş-yaşam dengesi", "ebeveyn izinleri", "karşılaştırmalı hukuk"]
+  anahtar_en: ["family-friendly labour law", "work-life balance", "parental leave", "comparative law"]
+
+- tur: bolum
+  baslik: "Yoksulluk ve Hukuk: Türk İş Hukuku'nda Kadınlar"
+  baslik_en: "Poverty and Law: Women in Turkish Labour Law"
+  anahtar: [kadın yoksulluğu, iş hukuku, ayrımcılık, kadın istihdamı]
+  anahtar_en: [women's poverty, labour law, discrimination, women's employment]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2022
+  kitap: "Sosyal Politika Ekseninde Yoksulluk"
+  editorler: ["Öcal, A. T."]
+  yayinci: "Gazi Kitabevi"
+  yer: "Ankara"
+  sayfa: "191-220"
+  dil: tr
+
+# ---------------- Bildiriler ----------------
+- tur: bildiri
+  baslik: "Anti-Sosyal Çalışma Saatleri"
+  baslik_en: "Unsocial Working Hours"
+  anahtar: [anti-sosyal çalışma saatleri, zaman temelli refah, sosyal riskler, zaman yoksulluğu]
+  anahtar_en: [unsocial working hours, anti-social working hours, time-based welfare, social risks, time poverty]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2025
+  konferans: "EGE 14th International Conference on Social Sciences"
+  yer: "İzmir"
+  tarih: "23-29 Aralık 2025"
+  cilt: "5"
+  sayfa: "1806-1812"
+  dil: tr
+
+- tur: bildiri
+  baslik: "Aile Temelli Bakım Politikaları"
+  baslik_en: "Family-Based Care Policies"
+  anahtar: [bakım politikaları, refah rejimleri, toplumsal cinsiyet, sosyal politika]
+  anahtar_en: [care policies, welfare regimes, gender, social policy]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2025
+  konferans: "EGE 14th International Conference on Social Sciences"
+  yer: "İzmir"
+  tarih: "23-29 Aralık 2025"
+  cilt: "5"
+  sayfa: "1798-1805"
+  dil: tr
+
+- tur: bildiri
+  baslik: "Türkiye ve Avrupa Birliği Ülkelerinde Ebeveyn İzinleri"
+  baslik_en: "Parental Leave in Turkey and European Union Countries"
+  anahtar: [ebeveyn izni, toplumsal cinsiyet eşitliği, iş-yaşam dengesi, karşılaştırmalı iş hukuku, analık izni, babalık izni]
+  anahtar_en: [parental leave, gender equality, work-life balance, comparative labor law, maternity leave, paternity leave]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2025
+  konferans: "Business Journal 5th International Paris Social Science Congress"
+  yer: "Paris"
+  tarih: "20-22 Aralık 2025"
+  cilt: "1"
+  sayfa: "724-733"
+  dil: tr
+
+- tur: bildiri
+  baslik: "Koşullu Risklere Karşı Sosyal Koruma"
+  baslik_en: "Social Protection against Contingent Risks"
+  anahtar: [koşullu riskler, şoklara duyarlı sosyal koruma, sosyal risk yönetimi, yoksulluk, dayanıklılık, afet riski finansmanı]
+  anahtar_en: [contingent risks, shock-responsive social protection, social risk management, poverty, resilience, disaster risk financing]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2025
+  konferans: "Business Journal 5th International Paris Social Science Congress"
+  yer: "Paris"
+  tarih: "20-22 Aralık 2025"
+  cilt: "1"
+  sayfa: "716-723"
+  dil: tr
+
+- tur: bildiri
+  baslik: "Toplumsal Hayata Olumsuz Katılıma Yönelik Sosyal Politikalar"
+  baslik_en: "Social Policies toward Adverse Incorporation into Social Life"
+  anahtar: [olumsuz katılım, sosyal dışlanma, güvencesiz çalışma, sosyal politika, çalışan yoksullar, platform ekonomisi]
+  anahtar_en: [adverse incorporation, social exclusion, precarious work, social policy, working poor, platform economy]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2025
+  konferans: "Anadolu 18th International Conference on Social Sciences"
+  yer: "Mardin"
+  tarih: "19-21 Aralık 2025"
+  cilt: "2"
+  sayfa: "499-505"
+  dil: tr
+
+- tur: bildiri
+  baslik: "İş Kazası ve Meslek Hastalıkları Sigortasının Finansmanında Risk Havuzlaması ve Prim Farklılaştırması: Teori ve Türkiye Uygulaması"
+  baslik_en: "Risk Pooling and Experience Rating in the Financing of Work Accidents and Occupational Diseases Insurance: Theory and the Turkish Case"
+  anahtar: [iş kazası ve meslek hastalığı sigortası, kısa vadeli sigorta kolları, risk havuzlaması, deneyim derecelendirmesi, prim farklılaştırması, sosyal güvenlik finansmanı]
+  anahtar_en: [work accidents and occupational diseases insurance, short-term insurance branches, risk pooling, experience rating, premium differentiation, social security financing]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2025
+  konferans: "Anadolu 18th International Conference on Social Sciences"
+  yer: "Mardin"
+  tarih: "19-21 Aralık 2025"
+  cilt: "2"
+  sayfa: "491-498"
+  dil: tr
+
+- tur: bildiri
+  baslik: "Kriz Dönemlerinde Aile Dayanıklılığı"
+  baslik_en: "Family Resilience in Times of Crisis"
+  anahtar: [aile dayanıklılığı, kriz yönetimi, sosyal politika, kurumsal destek]
+  anahtar_en: [family resilience, crisis management, social policy, institutional support]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2025
+  konferans: "Aile ve Sürdürülebilir Gelecek Kongresi"
+  yer: "Ankara"
+  tarih: "11-12 Aralık 2025"
+  ozet_bildiri: true
+  dil: tr
+
+- tur: bildiri
+  baslik: "Sosyal Korumanın Yeterliliği İle İstihdam Piyasaları Arasındaki İlişki: Küresel Bir Analiz"
+  baslik_en: "The Relationship between Social Protection Adequacy and Labour Markets: A Global Analysis"
+  anahtar: [sosyal koruma, istihdam piyasaları, işgücü katılımı, kırılgan istihdam, bölgesel eşitsizlikler]
+  anahtar_en: [social protection, labour markets, labour force participation, vulnerable employment, regional inequalities]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2024
+  konferans: "EGE 12th International Conference on Social Sciences"
+  yer: "İzmir"
+  tarih: "26-30 Aralık 2024"
+  cilt: "4"
+  sayfa: "4015-4028"
+  dil: tr
+
+- tur: bildiri
+  baslik: "Kamu Eğitim Harcamaları İle Ne Eğitimde Ne İstihdamda Olan Genç (NEET) Oranları Arasındaki İlişki"
+  baslik_en: "The Relationship between Public Education Expenditures and the Rate of Young People Not in Education, Employment or Training (NEET)"
+  anahtar: [ne eğitimde ne istihdamda olan gençler, eğitim harcamaları, kamu politikaları, korelasyon analizi, regresyon analizi, zaman serisi analizi]
+  anahtar_en: ["not in education, employment or training", education expenditures, public policies, correlation analysis, regression analysis, time series analysis]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2024
+  konferans: "EGE 12th International Conference on Social Sciences"
+  yer: "İzmir"
+  tarih: "26-30 Aralık 2024"
+  cilt: "4"
+  sayfa: "5024-5036"
+  dil: tr
+
+- tur: bildiri
+  baslik: "Bakım Veren Yüküne Yönelik Sosyal Politikalar"
+  baslik_en: "The Social Policies for Caregiver Burden"
+  anahtar: [bakım veren yükü, bakım verme, hasta]
+  anahtar_en: [caregiver burden, caregiving, patient]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2024
+  konferans: "International 6th Bursa Scientific Researches Congress"
+  yer: "Bursa"
+  tarih: "24-26 Aralık 2024"
+  sayfa: "484-492"
+  dil: tr
+
+- tur: bildiri
+  baslik: "Yaşam Memnuniyeti ve Sosyal Destek Arasındaki İlişki: Sosyal Politika Önerileri"
+  baslik_en: "The Relationship between Life Satisfaction and Social Support: Social Policy Recommendations"
+  anahtar: [yaşam memnuniyeti, sosyal destek, sosyal politika]
+  anahtar_en: [life satisfaction, social support, social policy]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2024
+  konferans: "International 6th Bursa Scientific Researches Congress"
+  yer: "Bursa"
+  tarih: "24-26 Aralık 2024"
+  sayfa: "493-501"
+  dil: tr
+
+- tur: bildiri
+  baslik: "Türk İş Hukuku'nda İş Güvencesi"
+  baslik_en: "Job Security in Turkish Labour Law"
+  anahtar: [iş güvencesi, işe iade davaları, geçersiz fesih]
+  anahtar_en: [job security, reinstatement lawsuits, void termination]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2023
+  konferans: "2nd International Uludağ Scientific Researches Congress"
+  yer: "Bursa"
+  tarih: "4-5 Kasım 2023"
+  sayfa: "228-241"
+  dil: tr
+
+- tur: bildiri
+  baslik: "Geçersiz Fesihte İhtiyati Tedbir Kararları"
+  baslik_en: "Injunctions in Void Termination"
+  anahtar: [geçersiz fesih, ihtiyati tedbir kararı, tedbiren işe iade]
+  anahtar_en: [void termination, injunction decree, injunctive reinstatement]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2023
+  konferans: "2nd International Uludağ Scientific Researches Congress"
+  yer: "Bursa"
+  tarih: "4-5 Kasım 2023"
+  sayfa: "216-227"
+  dil: tr
+
+- tur: bildiri
+  baslik: "Ücret Yönetimi ve İş Hukuku Açısından Ücret"
+  baslik_en: "Wage Management and Wages from a Labour Law Perspective"
+  anahtar: [ücret yönetimi, ücret sistemleri, iş hukuku]
+  anahtar_en: [wage management, wage systems, labour law]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2022
+  konferans: "6th International Conference on Education, Management, Economy and Social Sciences"
+  yer: "Roma"
+  tarih: "13-17 Aralık 2022"
+  dil: tr
+
+- tur: bildiri
+  baslik: "Türk İş Hukuku'nda İşverenin Borçları"
+  baslik_en: "The Employer's Obligations in Turkish Labour Law"
+  anahtar: [iş sözleşmesi, işverenin borçları, iş hukuku]
+  anahtar_en: [employment contract, employer's obligations, labour law]
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2022
+  konferans: "6th International Conference on Education, Management, Economy and Social Sciences"
+  yer: "Roma"
+  tarih: "13-17 Aralık 2022"
+  dil: tr
+
+- tur: bildiri
+  baslik: "Türk İş Hukukunda ve Uluslararası İş Hukuku Kaynaklarında Aile Dostu Uygulamalar"
+  baslik_en: "Family-Friendly Practices in Turkish Labour Law and International Labour Law Sources"
+  anahtar: [aile dostu iş hukuku, iş-aile dengesi, esnek çalışma, izin düzenlemeleri, bağımlı bakımı]
+  anahtar_en: [family-friendly labour law, work–family balance, flexible work, leave regulations, dependant care]
+  yazarlar: ["Tunç, Y. E.", "Şakar, M. M."]
+  yil: 2022
+  konferans: "5th Political Science and International Relations Congress"
+  yer: "Trabzon"
+  ozet_bildiri: true
+  dil: tr
+
+- tur: bildiri
+  baslik: "Suriyeli Sığınmacıların Eğitimleri"
+  baslik_en: "Education of Syrian Refugees"
+  yazarlar: ["Tunç, Y. E.", "Koçer, M."]
+  yil: 2018
+  konferans: "Congress of Human and Social Sciences"
+  yer: "Antalya"
+  tarih: "23-25 Kasım 2018"
+  sayfa: "1-10"
+  yayinda: false   # AVESİS'te "Yayınlanmadı" olarak işaretli
+  dil: tr
