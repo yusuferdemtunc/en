@@ -412,6 +412,7 @@ def sayfa(baslik, govde, aciklama, yol, ek_head="", karsi_yol="/") -> str:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(baslik)}</title>
+<meta name="google-site-verification" content="yqfwXk6qcrNv792liUOY_SGHLFbCR74im_Hx4tNI2aA">
 <meta name="description" content="{e(aciklama)}">
 <link rel="canonical" href="{BASE}{yol}">
 <link rel="alternate" hreflang="{DIL}" href="{BASE}{yol}">
