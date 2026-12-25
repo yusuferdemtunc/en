@@ -1,4 +1,4 @@
-# Yayın listesi. Kaynak: AVESİS (18.12.2026 itibarıyla görünen 33 kayıt).
+# Yayın listesi. Kaynak: AVESİS (18.12.2026 itibarıyla görünen kayıtlar) ve DergiPark (Memleket Siyaset Yönetim, 2026).
 # Alanlar:
 #   tur: makale | bildiri | kitap | bolum
 #   baslik_en / baslik_tr: başlığın diğer dildeki karşılığı (her yayında zorunlu)
@@ -9,6 +9,21 @@
 #   pdf: assets/pdf/<dosya>.pdf  (yalnızca yayınevi politikası izin veriyorsa, çoğunlukla kabul edilmiş makale sürümü)
 #   yayinda: false -> listede gösterilmez
 # Yazar sırası AVESİS'teki sıraya göredir.
+
+- tur: makale
+  baslik: "Türkiye'de Yaşlı Dostu Çalışma Yaşamı: Mevzuat, Uygulama Sorunları ve Politika Önerileri"
+  baslik_en: "Age-Friendly Working Life in Türkiye: Legislation, Implementation Challenges, and Policy Recommendations"
+  yazarlar: ["Tunç, Y. E."]
+  yil: 2026
+  dergi: "Memleket Siyaset Yönetim"
+  cilt: "21"
+  sayi: "48"
+  sayfa: "413-449"
+  doi: "10.56524/msydergi.1708557"
+  indeks: ["Scopus", "TR Dizin"]
+  dil: tr
+  anahtar: ["yaşlı", "emeklilik", "yaşlı istihdamı", "yaş ayrımcılığı", "demografik dönüşüm"]
+  anahtar_en: ["elderly", "retirement", "elderly employment", "age discrimination", "demographic transition"]
 
 - tur: makale
   baslik: "Mobbing ile Mücadelede İş Sağlığı ve Güvenliği Hukuku"
